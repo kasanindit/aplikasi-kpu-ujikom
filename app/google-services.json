@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "378531848094",
+    "project_id": "kpu-ujikom",
+    "storage_bucket": "kpu-ujikom.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378531848094:android:b58a06df0138d12677408f",
+        "android_client_info": {
+          "package_name": "com.example.kpu_ujikom"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "378531848094-1l5e4nst1c1p2ifrngiinqgbuv6bta9r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.kpu_ujikom",
+            "certificate_hash": "fb389c3dcfeab2bc67d1216a907bf89cd11c1d2b"
+          }
+        },
+        {
+          "client_id": "378531848094-693ujmu92j69bek76m1v61onlfe8ktf8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnt5ox58Ny57d2D09eiqb0ukr9abUlW1A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "378531848094-693ujmu92j69bek76m1v61onlfe8ktf8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

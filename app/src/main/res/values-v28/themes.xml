@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="DashboardMenuButton.Exit" parent="DashboardMenuButton">
+        <item name="android:backgroundTint">@color/dashboard_button_exit</item>
+        <item name="android:buttonCornerRadius">12dp</item>
+    </style>
+</resources>

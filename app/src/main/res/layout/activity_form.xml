@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dashboard_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingTop="28dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="28dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_horizontal">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Kembali"
+                android:src="@drawable/arrow_back_"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/form_title"
+                android:textColor="@color/dashboard_text_primary"
+                android:layout_gravity="center_vertical"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/form_subtitle"
+            android:textColor="@color/dashboard_text_secondary"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/bg_dashboard_panel"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                style="@style/FormFieldLabel"
+                android:text="@string/label_nik" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/edtNik"
+                    style="@style/FormTextInput"
+                    android:layout_weight="0.5"
+                    android:hint="@string/hint_nik"
+                    android:inputType="number"
+                    android:maxLength="16"
+                    tools:ignore="TouchTargetSizeCheck" />
+
+                <Button
+                    android:id="@+id/btnCekNik"
+                    style="@style/ButtonCekNIK"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="4dp"
+                    android:text="@string/cek_nik"
+                    tools:ignore="TouchTargetSizeCheck" />
+
+            </LinearLayout>
+
+
+
+
+            <LinearLayout
+                android:id="@+id/layoutHasilCekNik"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_dashboard_panel"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/tvCekNikNama"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/dashboard_text_primary"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    tools:text="Nama Pemilih" />
+
+                <TextView
+                    android:id="@+id/tvCekNikNomor"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/dashboard_text_secondary"
+                    android:textSize="14sp"
+                    tools:text="NIK: 3200000000000000" />
+
+                <TextView
+                    android:id="@+id/tvCekNikDetail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/dashboard_text_secondary"
+                    android:textSize="14sp"
+                    tools:text="08123456789 | Laki-Laki" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/FormFieldLabel"
+                android:layout_marginTop="14dp"
+                android:text="@string/label_nama_lengkap" />
+
+            <EditText
+                android:id="@+id/edtNamaLengkap"
+                style="@style/FormTextInput"
+                android:hint="@string/hint_nama_lengkap"
+                android:inputType="textPersonName|textCapWords"
+                android:minHeight="48dp" />
+
+            <TextView
+                style="@style/FormFieldLabel"
+                android:layout_marginTop="14dp"
+                android:text="@string/label_nomor_handphone" />
+
+            <EditText
+                android:id="@+id/edtNomorHandphone"
+                style="@style/FormTextInput"
+                android:hint="@string/hint_nomor_handphone"
+                android:inputType="phone"
+                android:minHeight="48dp" />
+
+            <TextView
+                style="@style/FormFieldLabel"
+                android:layout_marginTop="14dp"
+                android:text="@string/label_jenis_kelamin" />
+
+            <RadioGroup
+                android:id="@+id/rgJenisKelamin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/rbLakiLaki"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/jenis_kelamin_laki_laki"
+                    android:textColor="@color/dashboard_text_primary"
+                    android:textSize="14sp"
+                    tools:ignore="TouchTargetSizeCheck" />
+
+                <RadioButton
+                    android:id="@+id/rbPerempuan"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/jenis_kelamin_perempuan"
+                    android:textColor="@color/dashboard_text_primary"
+                    android:textSize="14sp"
+                    tools:ignore="TouchTargetSizeCheck" />
+            </RadioGroup>
+
+            <TextView
+                style="@style/FormFieldLabel"
+                android:layout_marginTop="14dp"
+                android:text="@string/label_tanggal_pendataan" />
+
+            <EditText
+                android:id="@+id/edtTanggalPendataan"
+                style="@style/FormTextInput"
+                android:clickable="true"
+                android:focusable="false"
+                android:hint="@string/hint_tanggal_pendataan"
+                android:inputType="date"
+                android:minHeight="48dp" />
+
+            <TextView
+                style="@style/FormFieldLabel"
+                android:layout_marginTop="14dp"
+                android:text="@string/label_alamat_rumah" />
+
+            <EditText
+                android:id="@+id/edtAlamatRumah"
+                style="@style/FormTextInput"
+                android:gravity="top|start"
+                android:hint="@string/hint_alamat_rumah"
+                android:inputType="textMultiLine|textCapSentences"
+                android:minLines="3" />
+
+            <Button
+                android:id="@+id/btnOpenMap"
+                style="@style/FormSecondaryButton"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="@color/button_tint"
+                android:text="@string/button_open_map" />
+
+            <TextView
+                style="@style/FormFieldLabel"
+                android:layout_marginTop="14dp"
+                android:text="@string/label_foto_bukti" />
+
+            <ImageView
+                android:id="@+id/imgBuktiPendataan"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_image_placeholder"
+                android:contentDescription="@string/label_foto_bukti"
+                android:padding="18dp"
+                android:scaleType="center"
+                android:src="@drawable/ic_image_placeholder" />
+
+            <Button
+                android:id="@+id/btnPilihGambar"
+                style="@style/FormSecondaryButton"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="@color/button_tint"
+                android:text="@string/button_pilih_gambar" />
+
+            <Button
+                android:id="@+id/btnSimpan"
+                style="@style/FormPrimaryButton"
+                android:layout_marginTop="32dp"
+                android:text="@string/button_submit" />
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

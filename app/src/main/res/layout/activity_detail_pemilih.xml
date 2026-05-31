@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dashboard_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingTop="28dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="28dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_horizontal">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Kembali"
+                android:src="@drawable/arrow_back_"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/title_detail_pemilih"
+                android:textColor="@color/dashboard_text_primary"
+                android:textSize="24sp"
+                android:layout_gravity="center_vertical"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/bg_dashboard_panel"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                style="@style/DetailFieldLabel"
+                android:text="@string/label_nik" />
+
+            <TextView
+                android:id="@+id/tvDetailNik"
+                style="@style/DetailFieldValue"
+                android:text="@string/zonk_placeholder" />
+
+            <TextView
+                style="@style/DetailFieldLabel"
+                android:layout_marginTop="14dp"
+                android:text="@string/label_nama_lengkap" />
+
+            <TextView
+                android:id="@+id/tvDetailNamaLengkap"
+                style="@style/DetailFieldValue"
+                android:text="@string/zonk_placeholder" />
+
+            <TextView
+                style="@style/DetailFieldLabel"
+                android:layout_marginTop="14dp"
+                android:text="@string/label_nomor_handphone" />
+
+            <TextView
+                android:id="@+id/tvDetailNomorHandphone"
+                style="@style/DetailFieldValue"
+                android:text="@string/zonk_placeholder" />
+
+            <TextView
+                style="@style/DetailFieldLabel"
+                android:layout_marginTop="14dp"
+                android:text="@string/label_jenis_kelamin" />
+
+            <TextView
+                android:id="@+id/tvDetailJenisKelamin"
+                style="@style/DetailFieldValue"
+                android:text="@string/zonk_placeholder" />
+
+            <TextView
+                style="@style/DetailFieldLabel"
+                android:layout_marginTop="14dp"
+                android:text="@string/label_tanggal_pendataan" />
+
+            <TextView
+                android:id="@+id/tvDetailTanggalPendataan"
+                style="@style/DetailFieldValue"
+                android:text="@string/zonk_placeholder" />
+
+            <TextView
+                style="@style/DetailFieldLabel"
+                android:layout_marginTop="14dp"
+                android:text="@string/label_alamat_rumah" />
+
+            <TextView
+                android:id="@+id/tvDetailAlamatRumah"
+                style="@style/DetailFieldValue"
+                android:text="@string/zonk_placeholder" />
+
+            <TextView
+                style="@style/DetailFieldLabel"
+                android:layout_marginTop="14dp"
+                android:text="@string/label_gambar_pendataan" />
+
+            <ImageView
+                android:id="@+id/imgBuktiPendataan"
+                android:layout_width="match_parent"
+                android:layout_height="220dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_image_placeholder"
+                android:contentDescription="@string/label_foto_bukti"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_image_placeholder" />
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

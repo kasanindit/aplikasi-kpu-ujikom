@@ -1,0 +1,69 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">kpu-ujikom</string>
+    <string name="dashboard_title">Pendataan Data Penduduk</string>
+    <string name="dashboard_subtitle">Silakan pilih menu yang tersedia</string>
+    <string name="menu_informasi_pemilu">Informasi Pemilihan Umum</string>
+    <string name="menu_form_entri_pemilih">Form Entri Data Calon Pemilih</string>
+    <string name="menu_lihat_informasi">Lihat Data</string>
+    <string name="menu_keluar">Keluar</string>
+
+    <string name="title_login">Login</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+    <string name="button_login">Login</string>
+    <string name="or">atau</string>
+    <string name="belum_punya_akun">Belum memiliki akun?</string>
+    <string name="to_register">Daftar disini.</string>
+    <string name="sudah_punya_akun">Sudah memiliki akun?</string>
+    <string name="to_login">Login disini.</string>
+    <string name="title_register">Register</string>
+    <string name="label_confirm_password">Konfirmasi Password</string>
+    <string name="button_register">Daftar</string>
+    <string name="password_salah">Password salah. Silakan lakukan login kembali</string>
+    <string name="email_tidak_terdaftar">Email belum terdaftar. Silakan registrasi.</string>
+    <string name="format_email_tidak_valid">Format email salah. Silakan periksa kembali</string>
+    <string name="email_dan_password_tidak_boleh_kosong">Email atau password tidak boleh kosong</string>
+
+    <string name="form_title">Form Entri Calon Pemilih</string>
+    <string name="form_subtitle">Lengkapi data pendataan calon pemilih</string>
+    <string name="label_nik">NIK</string>
+    <string name="hint_nik">Masukkan 16 digit NIK</string>
+    <string name="cek_nik">Periksa NIK</string>
+    <string name="label_nama_lengkap">Nama Lengkap</string>
+    <string name="hint_nama_lengkap">Masukkan nama lengkap</string>
+    <string name="label_nomor_handphone">Nomor Handphone</string>
+    <string name="hint_nomor_handphone">Contoh: 081234567890</string>
+    <string name="label_jenis_kelamin">Jenis Kelamin</string>
+    <string name="jenis_kelamin_laki_laki">Laki-Laki</string>
+    <string name="jenis_kelamin_perempuan">Perempuan</string>
+    <string name="label_tanggal_pendataan">Tanggal Pendataan</string>
+    <string name="hint_tanggal_pendataan">Pilih tanggal</string>
+    <string name="label_alamat_rumah">Alamat Rumah</string>
+    <string name="hint_alamat_rumah">Masukkan alamat rumah</string>
+    <string name="label_foto_bukti">Foto Rumah</string>
+    <string name="label_gambar_pendataan">Gambar Proses Pendataan</string>
+    <string name="button_pilih_gambar">Pilih atau ambil Foto</string>
+    <string name="button_open_map">Ambil alamat</string>
+    <string name="button_submit">Submit</string>
+    <string name="button_kembali">Kembali</string>
+
+    <string name="title_detail_pemilih">Informasi Data Pemilih</string>
+    <string name="title_list_data_pemilih">Daftar Data Pemilih</string>
+    <string name="title_informasi_pemilihan">Informasi Pemilihan Umum</string>
+
+    <string name="zonk_placeholder">-</string>
+    <string name="title_about_pemilu">Tentang Pemilu</string>
+    <string name="deskripsi_tentang_pemilu">Pemilihan umum adalah proses demokrasi untuk memilih wakil rakyat atau pemimpin pemerintahan secara langsung, umum, bebas, rahasia, jujur, dan adil.</string>
+    <string name="titke_tujuan_pemilu">Tujuan Pemilu</string>
+    <string name="deskripis_tujuan_pemilu">Menyalurkan hak pilih masyarakat, memilih pemimpin secara sah, serta mendukung pelaksanaan demokrasi.</string>
+    <string name="title_syarat_pemilih">Syarat Pemilih</string>
+    <string name="deskripsi_syarat_pemilih">- Warga Negara Indonesia\n- Berusia 17 tahun atau sudah/pernah menikah\n- Memiliki NIK/KTP\n- Tidak sedang dicabut hak pilihnya.</string>
+    <string name="title_data_yang_dicatat">Data yang Dicatat</string>
+    <string name="data_yang_dicatat" tools:ignore="StringEscaping">- NIK\n- Nama lengkap\n- Nomor handphone\n- Jenis kelamin\n- Tanggal pendataan\n- Alamat rumah\n- Foto pendataan\n- Lokasi rumah.</string>
+    <string name="title_peran_petugas">Peran Petugas</string>
+    <string name="peran_petugas">Petugas memastikan data calon pemilih:\n- Sesuai identitas\n- Mengisi form dengan benar\n- Mengambil foto bukti\n- Menentukan lokasi rumah.</string>
+    <string name="title_keamanan_data">Keamanan Data</string>
+    <string name="keamanan_data">Data pemilih harus dijaga kerahasiaannya. Akses aplikasi dilakukan melalui login agar data hanya digunakan oleh petugas yang berwenang.</string>
+
+
+</resources>
